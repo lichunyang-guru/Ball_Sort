@@ -23,6 +23,10 @@ public class ScreenLayoutAdapter : MonoBehaviour
         public Vector2 portraitAnchoredPosition;
         [Tooltip("横屏时目标 UI 的 anchoredPosition。")]
         public Vector2 landscapeAnchoredPosition;
+        [Tooltip("UI 可占用的父容器宽度比例。0 表示沿用原宽度。")]
+        [Range(0f, 1f)] public float portraitWidthFraction;
+        [Range(0f, 1f)] public float landscapeWidthFraction;
+        [Min(0f)] public float maxWidth;
     }
 
     [System.Serializable]
@@ -52,6 +56,16 @@ public class ScreenLayoutAdapter : MonoBehaviour
     [Tooltip("需要随横竖屏调整参数的相机。")]
     public Camera targetCamera;
 
+    [Header("Scenery")]
+    [SerializeField] private SpriteRenderer backdrop;
+    [SerializeField] private Sprite portraitBackdrop;
+    [SerializeField] private Sprite landscapeBackdrop;
+    [SerializeField] private SpriteRenderer tabletop;
+    [SerializeField] private Sprite portraitTabletop;
+    [SerializeField] private Sprite landscapeTabletop;
+    [Tooltip("底座入场后，木板后沿的世界坐标 Y。")]
+    [SerializeField] private float tabletopSurfaceY = -3.28f;
+
     [Header("Top UI Layout")]
     [Tooltip("顶部 UI 在竖屏和横屏下的位置配置。")]
     public UiLayoutSettings topUiLayout = new UiLayoutSettings();
@@ -59,6 +73,12 @@ public class ScreenLayoutAdapter : MonoBehaviour
     [Header("Bottom UI Layout")]
     [Tooltip("底部 UI 在竖屏和横屏下的位置配置。")]
     public UiLayoutSettings bottomUiLayout = new UiLayoutSettings();
+    [Tooltip("横屏时标题和按钮距各自屏幕侧边的宽度比例。")]
+    [Range(0f, 0.5f)] public float landscapeSideInsetFraction;
+    [Tooltip("按钮的竖屏尺寸；留空时使用场景尺寸。")]
+    public Vector2 portraitButtonSize;
+    [Tooltip("横屏按钮相对于竖屏按钮的尺寸倍率。")]
+    [Min(0.1f)] public float landscapeButtonSizeMultiplier = 1f;
 
     [Header("Camera Layout")]
     [Tooltip("相机适配模式；Auto 会根据相机是否正交自动选择。")]
@@ -77,7 +97,9 @@ public class ScreenLayoutAdapter : MonoBehaviour
 
     private int lastScreenWidth = -1;
     private int lastScreenHeight = -1;
-    private LayoutOrientation? lastAppliedOrientation;
+    private float lastCanvasWidth = -1f;
+    private float tabletopHiddenY;
+    private float tabletopEntryProgress;
 
     private void OnEnable()
     {
@@ -89,12 +111,7 @@ public class ScreenLayoutAdapter : MonoBehaviour
 
     private void Update()
     {
-        if (!keepWatchingResolution)
-        {
-            return;
-        }
-
-        if (lastScreenWidth != Screen.width || lastScreenHeight != Screen.height)
+        if (keepWatchingResolution)
         {
             ApplyCurrentLayout(false);
         }
@@ -108,20 +125,25 @@ public class ScreenLayoutAdapter : MonoBehaviour
 
     private void ApplyCurrentLayout(bool force)
     {
-        lastScreenWidth = Screen.width;
-        lastScreenHeight = Screen.height;
-
-        LayoutOrientation orientation = GetCurrentOrientation();
-        if (!force && lastAppliedOrientation == orientation)
+        float canvasWidth = topUi != null && topUi.parent is RectTransform parent ? parent.rect.width : 0f;
+        if (!force && lastScreenWidth == Screen.width && lastScreenHeight == Screen.height &&
+            Mathf.Approximately(lastCanvasWidth, canvasWidth))
         {
             return;
         }
 
+        lastScreenWidth = Screen.width;
+        lastScreenHeight = Screen.height;
+        lastCanvasWidth = canvasWidth;
+
+        LayoutOrientation orientation = GetCurrentOrientation();
         ApplyUiLayout(topUi, topUiLayout, orientation, true);
+        if (bottomUi != null && portraitButtonSize.x > 0f && portraitButtonSize.y > 0f)
+            bottomUi.sizeDelta = orientation == LayoutOrientation.Landscape
+                ? portraitButtonSize * landscapeButtonSizeMultiplier : portraitButtonSize;
         ApplyUiLayout(bottomUi, bottomUiLayout, orientation, false);
         ApplyCameraLayout(orientation);
-
-        lastAppliedOrientation = orientation;
+        FitScenery();
     }
 
     private LayoutOrientation GetCurrentOrientation()
@@ -149,32 +171,34 @@ public class ScreenLayoutAdapter : MonoBehaviour
             return;
         }
 
-        if (isTopUi)
-        {
-            if (orientation == LayoutOrientation.Portrait)
-            {
-                SetAnchors(target, new Vector2(0.5f, 1f));
-            }
-            else
-            {
-                SetAnchors(target, new Vector2(0f, 0.5f));
-            }
-        }
-        else
-        {
-            if (orientation == LayoutOrientation.Portrait)
-            {
-                SetAnchors(target, new Vector2(0.5f, 0f));
-            }
-            else
-            {
-                SetAnchors(target, new Vector2(1f, 0.5f));
-            }
-        }
+        bool landscape = orientation == LayoutOrientation.Landscape;
+        Vector2 anchor = landscape
+            ? new Vector2(isTopUi ? 0f : 1f, 0.5f)
+            : new Vector2(0.5f, isTopUi ? 1f : 0f);
+        target.anchorMin = anchor;
+        target.anchorMax = anchor;
+        // 横屏下载按钮跟随右边缘布局，脉冲动画围绕按钮中心缩放。
+        target.pivot = landscape && !isTopUi ? new Vector2(0.5f, 0.5f) : anchor;
 
-        target.anchoredPosition = orientation == LayoutOrientation.Portrait
+        Vector2 position = orientation == LayoutOrientation.Portrait
             ? settings.portraitAnchoredPosition
             : settings.landscapeAnchoredPosition;
+        if (orientation == LayoutOrientation.Landscape && target.parent is RectTransform container)
+            position.x += (isTopUi ? 1f : -1f) * container.rect.width * landscapeSideInsetFraction;
+        target.anchoredPosition = position;
+
+        float widthFraction = orientation == LayoutOrientation.Portrait
+            ? settings.portraitWidthFraction
+            : settings.landscapeWidthFraction;
+        if (widthFraction > 0f && target.parent is RectTransform parent)
+        {
+            float width = parent.rect.width * widthFraction;
+            if (settings.maxWidth > 0f)
+            {
+                width = Mathf.Min(width, settings.maxWidth);
+            }
+            target.sizeDelta = new Vector2(width, target.sizeDelta.y);
+        }
     }
 
     private void ApplyCameraLayout(LayoutOrientation orientation)
@@ -210,11 +234,66 @@ public class ScreenLayoutAdapter : MonoBehaviour
             : cameraLayout.landscapeFieldOfView;
     }
 
-    private void SetAnchors(RectTransform target, Vector2 anchor)
+    public void SetTabletopEntryProgress(float progress)
     {
-        target.anchorMin = anchor;
-        target.anchorMax = anchor;
-        target.pivot = anchor;
+        tabletopEntryProgress = progress;
+        if (tabletop == null)
+        {
+            return;
+        }
+
+        Vector3 position = tabletop.transform.position;
+        position.y = Mathf.Lerp(tabletopHiddenY, tabletopSurfaceY, progress);
+        tabletop.transform.position = position;
+    }
+
+    private void FitScenery()
+    {
+        if (targetCamera == null || !targetCamera.orthographic || Screen.height <= 0)
+        {
+            return;
+        }
+
+        float viewHeight = targetCamera.orthographicSize * 2f;
+        float viewWidth = viewHeight * Screen.width / Screen.height;
+        Vector3 cameraPosition = targetCamera.transform.position;
+        bool wide = Screen.width >= Screen.height;
+
+        if (backdrop != null)
+        {
+            backdrop.sprite = wide ? landscapeBackdrop : portraitBackdrop;
+            FitSprite(backdrop, cameraPosition.x, cameraPosition.y, viewWidth, viewHeight);
+        }
+
+        if (tabletop != null)
+        {
+            tabletop.sprite = wide ? landscapeTabletop : portraitTabletop;
+            Sprite sprite = tabletop.sprite;
+            if (sprite != null)
+            {
+                // The sprite pivot marks the back edge of the wood where the snow meets it.
+                float viewBottom = cameraPosition.y - viewHeight * 0.5f;
+                Bounds bounds = sprite.bounds;
+                float scaleY = (tabletopSurfaceY - viewBottom + 0.02f) / -bounds.min.y;
+                // Keep the top edge below the camera even if the screen rotates during the intro.
+                tabletopHiddenY = viewBottom - bounds.max.y * scaleY - 0.02f;
+                FitSprite(tabletop, cameraPosition.x, tabletopSurfaceY, viewWidth, bounds.size.y * scaleY);
+                SetTabletopEntryProgress(tabletopEntryProgress);
+            }
+        }
+    }
+
+    private static void FitSprite(SpriteRenderer renderer, float x, float y, float width, float height)
+    {
+        if (renderer.sprite == null)
+        {
+            return;
+        }
+
+        Vector3 size = renderer.sprite.bounds.size;
+        Transform spriteTransform = renderer.transform;
+        spriteTransform.position = new Vector3(x, y, spriteTransform.position.z);
+        spriteTransform.localScale = new Vector3(width / size.x, height / size.y, 1f);
     }
 
     private float GetOrthographicSizeForMinWidth(float baseSize, float minWorldWidth)

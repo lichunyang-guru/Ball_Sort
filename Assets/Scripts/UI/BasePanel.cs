@@ -31,6 +31,7 @@ public class BasePanel : MonoBehaviour
 
     public void Download()
     {
+        PlayableEvents.CtaClicked();
         Utils.OpenStore();
     }
 }

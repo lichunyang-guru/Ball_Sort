@@ -14,6 +14,8 @@ public class ShootBall : MonoBehaviour
     public Transform moveShoot;
     public Transform gameRoot;
     public GuidePanel guidePanel;
+    [SerializeField] private CanvasGroup gameplayHud;
+    [SerializeField] private ScreenLayoutAdapter screenLayout;
 
     [Header("Water Stream")]
     public Material streamMaterial;
@@ -106,7 +108,7 @@ public class ShootBall : MonoBehaviour
         if (pathRoot == null || pathRoot.childCount < 2 || streamMaterial == null)
         {
             Debug.LogWarning("ShootRoot 需要至少两个路径节点和 Stream Material。", this);
-            PlayGameRootEnter();
+            StartCoroutine(PlayGameRootEnter());
             return;
         }
 
@@ -380,7 +382,7 @@ public class ShootBall : MonoBehaviour
     {
         if (moveShoot == null)
         {
-            PlayGameRootEnter();
+            StartCoroutine(PlayGameRootEnter());
             return;
         }
 
@@ -388,26 +390,57 @@ public class ShootBall : MonoBehaviour
         moveShoot.DOMoveY(8.3f, 0.25f).OnComplete(() =>
         {
             moveShoot.gameObject.SetActive(false);
-            PlayGameRootEnter();
+            StartCoroutine(PlayGameRootEnter());
         });
     }
 
-    private void PlayGameRootEnter()
+    private IEnumerator PlayGameRootEnter()
     {
-        if (gameRoot == null)
+        if (gameRoot != null)
         {
-            CompleteGameRootEnter();
-            return;
+            const float duration = 0.5f;
+            const float targetY = 1002.4f;
+            gameRoot.DOKill();
+            float startY = gameRoot.position.y;
+            for (float elapsed = 0f; elapsed < duration; elapsed += Time.deltaTime)
+            {
+                float remaining = 1f - elapsed / duration;
+                Vector3 position = gameRoot.position;
+                position.y = Mathf.Lerp(startY, targetY, 1f - remaining * remaining);
+                gameRoot.position = position;
+                yield return null;
+            }
+
+            Vector3 finalPosition = gameRoot.position;
+            finalPosition.y = targetY;
+            gameRoot.position = finalPosition;
         }
 
-        gameRoot.DOKill();
-        gameRoot.DOMoveY(1003f, 0.5f).OnComplete(CompleteGameRootEnter);
+        if (screenLayout != null)
+        {
+            const float duration = 0.35f;
+            for (float elapsed = 0f; elapsed < duration; elapsed += Time.deltaTime)
+            {
+                float remaining = 1f - elapsed / duration;
+                screenLayout.SetTabletopEntryProgress(1f - remaining * remaining * remaining);
+                yield return null;
+            }
+
+            screenLayout.SetTabletopEntryProgress(1f);
+        }
+
+        CompleteGameRootEnter();
     }
 
     private void CompleteGameRootEnter()
     {
         if (boardController != null)
             boardController.SetBoardEntryInProgress(false);
+        if (gameplayHud != null)
+        {
+            gameplayHud.gameObject.SetActive(true);
+            gameplayHud.DOFade(1f, 0.35f).SetEase(Ease.InOutSine);
+        }
         ShowDelayedGuide();
     }
 

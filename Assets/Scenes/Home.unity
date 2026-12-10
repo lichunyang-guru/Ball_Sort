@@ -5209,97 +5209,91 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   languageTexts:
   - language: 10
-    text: Try to solve this
+    text: "Only 1% Can Beat This Christmas Challenge!"
   - language: 0
-    text: Probeer dit oplos
+    text: "Net 1% kan di\u00e9 Kersuitdaging baasraak!"
   - language: 1
-    text: "\u062D\u0627\u0648\u0644 \u062D\u0644 \u0647\u0630\u0627"
+    text: "\u0641\u0642\u0637 \u0661\u066a \u064a\u0645\u0643\u0646\u0647\u0645 \u0627\u062c\u062a\u064a\u0627\u0632 \u062a\u062d\u062f\u064a \u0639\u064a\u062f \u0627\u0644\u0645\u064a\u0644\u0627\u062f \u0647\u0630\u0627!"
   - language: 2
-    text: Saiatu hau ebazten
+    text: "% 1ek baino ez du Gabonetako erronka hau gainditzen!"
   - language: 3
-    text: "\u041F\u0430\u0441\u043F\u0440\u0430\u0431\u0443\u0439\u0446\u0435 \u0432\u044B\u0440\u0430\u0448\u044B\u0446\u044C
-      \u0433\u044D\u0442\u0430"
+    text: "\u0422\u043e\u043b\u044c\u043a\u0456 1% \u043c\u043e\u0436\u0430 \u043f\u0440\u0430\u0439\u0441\u0446\u0456 \u0433\u044d\u0442\u0430\u0435 \u043a\u0430\u043b\u044f\u0434\u043d\u0430\u0435 \u0432\u044b\u043f\u0440\u0430\u0431\u0430\u0432\u0430\u043d\u043d\u0435!"
   - language: 4
-    text: "\u041E\u043F\u0438\u0442\u0430\u0439 \u0441\u0435 \u0434\u0430 \u0433\u043E
-      \u0440\u0435\u0448\u0438\u0448"
+    text: "\u0421\u0430\u043c\u043e 1% \u043c\u043e\u0433\u0430\u0442 \u0434\u0430 \u0441\u0435 \u0441\u043f\u0440\u0430\u0432\u044f\u0442 \u0441 \u0442\u043e\u0432\u0430 \u043a\u043e\u043b\u0435\u0434\u043d\u043e \u043f\u0440\u0435\u0434\u0438\u0437\u0432\u0438\u043a\u0430\u0442\u0435\u043b\u0441\u0442\u0432\u043e!"
   - language: 5
-    text: "Intenta resoldre aix\xF2"
+    text: "Nom\u00e9s l\u20191% pot superar aquest repte de Nadal!"
   - language: 6
-    text: "\u8BD5\u7740\u89E3\u5F00\u5B83"
+    text: "\u53ea\u6709 1% \u7684\u4eba\u80fd\u901a\u8fc7 \u8fd9\u573a\u5723\u8bde\u6311\u6218\uff01"
   - language: 7
-    text: "Zkus to vy\u0159e\u0161it"
+    text: "Jen 1 % zvl\u00e1dne tuhle v\u00e1no\u010dn\u00ed v\u00fdzvu!"
   - language: 8
-    text: "Pr\xF8v at l\xF8se dette"
+    text: "Kun 1 % kan klare denne juleudfordring!"
   - language: 9
-    text: Probeer dit op te lossen
+    text: "Slechts 1% kan deze kerstuitdaging aan!"
   - language: 11
-    text: Proovi see lahendada
+    text: "Vaid 1% suudab selle j\u00f5uluv\u00e4ljakutse l\u00e4bida!"
   - language: 12
-    text: Royn at loysa hetta
+    text: "Bara 1% kl\u00e1ra hesa j\u00f3laavbj\u00f3\u00f0ingina!"
   - language: 13
-    text: "Yrit\xE4 ratkaista t\xE4m\xE4"
+    text: "Vain 1 % selvitt\u00e4\u00e4 t\u00e4m\u00e4n jouluhaasteen!"
   - language: 14
-    text: "Essaie de r\xE9soudre \xE7a"
+    text: "Seuls 1 % rel\u00e8vent ce d\u00e9fi de No\u00ebl !"
   - language: 15
-    text: "Versuche, das zu l\xF6sen"
+    text: "Nur 1 % schaffen diese Weihnachts-Challenge!"
   - language: 16
-    text: "\u03A0\u03C1\u03BF\u03C3\u03C0\u03AC\u03B8\u03B7\u03C3\u03B5 \u03BD\u03B1
-      \u03C4\u03BF \u03BB\u03CD\u03C3\u03B5\u03B9\u03C2"
+    text: "\u039c\u03cc\u03bd\u03bf \u03c4\u03bf 1% \u03be\u03b5\u03c0\u03b5\u03c1\u03bd\u03ac \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c7\u03c1\u03b9\u03c3\u03c4\u03bf\u03c5\u03b3\u03b5\u03bd\u03bd\u03b9\u03ac\u03c4\u03b9\u03ba\u03b7 \u03c0\u03c1\u03cc\u03ba\u03bb\u03b7\u03c3\u03b7!"
   - language: 17
-    text: "\u05E0\u05E1\u05D5 \u05DC\u05E4\u05EA\u05D5\u05E8 \u05D0\u05EA \u05D6\u05D4"
+    text: "\u05e8\u05e7 1% \u05de\u05e6\u05dc\u05d9\u05d7\u05d9\u05dd \u05dc\u05e2\u05d1\u05d5\u05e8 \u05d0\u05ea\u05d2\u05e8 \u05d7\u05d2 \u05d4\u05de\u05d5\u05dc\u05d3 \u05d4\u05d6\u05d4!"
   - language: 18
-    text: "Pr\xF3b\xE1ld megoldani ezt"
+    text: "Csak 1% tudja teljes\u00edteni ezt a kar\u00e1csonyi kih\u00edv\u00e1st!"
   - language: 19
-    text: "Reyndu a\xF0 leysa \xFEetta"
+    text: "A\u00f0eins 1% r\u00e1\u00f0a vi\u00f0 \u00feessa j\u00f3la\u00e1skorun!"
   - language: 20
-    text: Coba selesaikan ini
+    text: "Hanya 1% yang bisa menaklukkan tantangan Natal ini!"
   - language: 21
-    text: Prova a risolvere questo
+    text: "Solo l\u20191% riesce a superare questa sfida di Natale!"
   - language: 22
-    text: "\u3053\u308C\u3092\u89E3\u3044\u3066\u307F\u3066"
+    text: "\u30af\u30ea\u30b9\u30de\u30b9\u30c1\u30e3\u30ec\u30f3\u30b8\u3092 \u30af\u30ea\u30a2\u3067\u304d\u308b\u306e\u306f\u308f\u305a\u304b1%\uff01"
   - language: 23
-    text: "\uC774\uAC78 \uD480\uC5B4 \uBCF4\uC138\uC694"
+    text: "\ub2e8 1%\ub9cc\uc774 \uc774 \ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucc4c\ub9b0\uc9c0\ub97c \uae70 \uc218 \uc788\uc5b4\uc694!"
   - language: 24
-    text: "M\u0113\u0123ini to atrisin\u0101t"
+    text: "Tikai 1 % sp\u0113j p\u0101rvar\u0113t \u0161o Ziemassv\u0113tku izaicin\u0101jumu!"
   - language: 25
-    text: "Pabandyk tai i\u0161spr\u0119sti"
+    text: "Tik 1 % gali \u012fveikti \u0161\u012f kal\u0117din\u012f i\u0161\u0161\u016bk\u012f!"
   - language: 26
-    text: "Pr\xF8v \xE5 l\xF8se dette"
+    text: "Bare 1 % klarer denne juleutfordringen!"
   - language: 27
-    text: "Spr\xF3buj to rozwi\u0105za\u0107"
+    text: "Tylko 1% poradzi sobie z tym \u015bwi\u0105tecznym wyzwaniem!"
   - language: 28
-    text: Tente resolver isto
+    text: "S\u00f3 1% consegue superar este desafio de Natal!"
   - language: 29
-    text: "\xCEncearc\u0103 s\u0103 rezolvi asta"
+    text: "Doar 1% pot trece de aceast\u0103 provocare de Cr\u0103ciun!"
   - language: 30
-    text: "\u041F\u043E\u043F\u0440\u043E\u0431\u0443\u0439 \u0440\u0435\u0448\u0438\u0442\u044C
-      \u044D\u0442\u043E"
+    text: "\u0422\u043e\u043b\u044c\u043a\u043e 1% \u0441\u043f\u0440\u0430\u0432\u0438\u0442\u0441\u044f \u0441 \u044d\u0442\u0438\u043c \u0440\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0435\u043d\u0441\u043a\u0438\u043c \u0438\u0441\u043f\u044b\u0442\u0430\u043d\u0438\u0435\u043c!"
   - language: 31
-    text: "Poku\u0161aj to rije\u0161iti"
+    text: "Samo 1 % mo\u017ee svladati ovaj bo\u017ei\u0107ni izazov!"
   - language: 32
-    text: "Sk\xFAs to vyrie\u0161i\u0165"
+    text: "T\u00fato viano\u010dn\u00fa v\u00fdzvu zvl\u00e1dne len 1 %!"
   - language: 33
-    text: "Poskusi to re\u0161iti"
+    text: "Le 1 % jih premaga ta bo\u017ei\u010dni izziv!"
   - language: 34
-    text: Intenta resolver esto
+    text: "\u00a1Solo el 1 % puede superar este reto navide\u00f1o!"
   - language: 35
-    text: "F\xF6rs\xF6k att l\xF6sa det h\xE4r"
+    text: "Bara 1 % klarar den h\u00e4r julutmaningen!"
   - language: 36
-    text: "\u0E25\u0E2D\u0E07\u0E41\u0E01\u0E49\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E19\u0E35\u0E49"
+    text: "\u0e21\u0e35\u0e40\u0e1e\u0e35\u0e22\u0e07 1% \u0e17\u0e35\u0e48\u0e1c\u0e48\u0e32\u0e19 \u0e20\u0e32\u0e23\u0e01\u0e34\u0e08\u0e17\u0e49\u0e32\u0e17\u0e32\u0e22\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e4c\u0e21\u0e32\u0e2a\u0e19\u0e35\u0e49\u0e44\u0e14\u0e49!"
   - language: 37
-    text: "Bunu \xE7\xF6zmeyi dene"
+    text: "Bu Noel m\u00fccadelesini sadece %1 tamamlayabilir!"
   - language: 38
-    text: "\u0421\u043F\u0440\u043E\u0431\u0443\u0439 \u0440\u043E\u0437\u0432'\u044F\u0437\u0430\u0442\u0438
-      \u0446\u0435"
+    text: "\u041b\u0438\u0448\u0435 1% \u0437\u0434\u043e\u043b\u0430\u0454 \u0446\u0435 \u0440\u0456\u0437\u0434\u0432\u044f\u043d\u0435 \u0432\u0438\u043f\u0440\u043e\u0431\u0443\u0432\u0430\u043d\u043d\u044f!"
   - language: 39
-    text: "H\xE3y th\u1EED gi\u1EA3i c\xE1i n\xE0y"
+    text: "Ch\u1ec9 1% c\u00f3 th\u1ec3 v\u01b0\u1ee3t qua th\u1eed th\u00e1ch Gi\u00e1ng sinh n\u00e0y!"
   - language: 40
-    text: "\u8BD5\u7740\u89E3\u5F00\u5B83"
+    text: "\u53ea\u6709 1% \u7684\u4eba\u80fd\u901a\u8fc7 \u8fd9\u573a\u5723\u8bde\u6311\u6218\uff01"
   - language: 41
-    text: "\u8A66\u8457\u89E3\u958B\u5B83"
+    text: "\u53ea\u6709 1% \u7684\u4eba\u80fd\u901a\u904e \u9019\u5834\u8056\u8a95\u6311\u6230\uff01"
   - language: 42
-    text: "\u0907\u0938\u0947 \u0939\u0932 \u0915\u0930\u0928\u0947 \u0915\u0940
-      \u0915\u094B\u0936\u093F\u0936 \u0915\u0930\u0947\u0902"
+    text: "\u0938\u093f\u0930\u094d\u092b\u093c 1% \u0932\u094b\u0917 \u0939\u0940 \u0907\u0938 \u0915\u094d\u0930\u093f\u0938\u092e\u0938 \u091a\u0941\u0928\u094c\u0924\u0940 \u0915\u094b \u092a\u093e\u0930 \u0915\u0930 \u092a\u093e\u0924\u0947 \u0939\u0948\u0902!"
 --- !u!114 &2720095879009497069
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5715,7 +5709,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Try to solve this
+  m_Text: Only 1% Can Beat This Christmas Challenge!
 --- !u!224 &7800444665653879771
 RectTransform:
   m_ObjectHideFlags: 0

@@ -156,6 +156,8 @@ public class GameController : MonoBehaviour
     private bool introDropInProgress;
     private bool boardEntryInProgress;
     private int completedTubeAnalyticsCount;
+    private bool challengeStarted;
+    private int reportedProgressQuarter;
 
     public void SetBoardEntryInProgress(bool inProgress)
     {
@@ -209,6 +211,8 @@ public class GameController : MonoBehaviour
         puzzleSolvedInvoked = false;
         introDropInProgress = false;
         completedTubeAnalyticsCount = 0;
+        challengeStarted = false;
+        reportedProgressQuarter = 0;
 
         List<IntroDropState> introDropStates = new List<IntroDropState>();
         for (int i = 0; i < levelEntries.Count; i++)
@@ -606,6 +610,11 @@ public class GameController : MonoBehaviour
 
         SelectionState selection = CreateSelection(sourceView, sourceModel);
         currentSelection = selection;
+        if (!challengeStarted)
+        {
+            challengeStarted = true;
+            PlayableEvents.Started();
+        }
         sourceView.SetSelected(true);
         StartTubeTransition(sourceView, PlaySelectTubeRoutine(selection));
     }
@@ -823,17 +832,22 @@ public class GameController : MonoBehaviour
         bool targetWasCompleted = targetModel.IsCompleted;
         targetModel.AddTop(move.Color, move.TransferCount);
         preparedMove.targetCompletedByMove = !targetWasCompleted && targetModel.IsCompleted;
+        preparedMove.puzzleSolvedByMove = CheckWinCondition(out int completedCount);
         if (preparedMove.targetCompletedByMove)
         {
-            RecordCompletedTube();
+            ReportChallengeProgress(completedCount);
         }
 
-        preparedMove.puzzleSolvedByMove = CheckWinCondition();
-        if (preparedMove.puzzleSolvedByMove)
+        if (preparedMove.puzzleSolvedByMove && gamePhase != GamePhase.Win)
         {
-            GameConfig.Instance?.AddTargetLevelCount();
             gamePhase = GamePhase.Win;
+            PlayableEvents.Solved();
         }
+
+        if (preparedMove.targetCompletedByMove)
+            RecordCompletedTube();
+        if (preparedMove.puzzleSolvedByMove)
+            GameConfig.Instance?.AddTargetLevelCount();
 
         AddPendingIncoming(targetView);
 
@@ -932,9 +946,24 @@ public class GameController : MonoBehaviour
         GameConfig.Instance.AddTargetCompleteCount();
     }
 
-    private bool CheckWinCondition()
+    private void ReportChallengeProgress(int completedCount)
     {
-        int completedCount = 0;
+        if (requiredCompletedTubeCount <= 0) return;
+        int reachedQuarter = Mathf.Min(3, completedCount * 4 / requiredCompletedTubeCount);
+        while (reportedProgressQuarter < reachedQuarter)
+        {
+            switch (++reportedProgressQuarter)
+            {
+                case 1: PlayableEvents.Progress25(); break;
+                case 2: PlayableEvents.Progress50(); break;
+                case 3: PlayableEvents.Progress75(); break;
+            }
+        }
+    }
+
+    private bool CheckWinCondition(out int completedCount)
+    {
+        completedCount = 0;
         int emptyCount = 0;
 
         foreach (TubeModel model in tubeModels.Values)

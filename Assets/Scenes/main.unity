@@ -528,6 +528,7 @@ Transform:
   - {fileID: 54698876}
   - {fileID: 522745342}
   - {fileID: 1271930332}
+  - {fileID: 3000000227}
   m_Father: {fileID: 825417730}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &125976619
@@ -1202,7 +1203,6 @@ Transform:
   m_Children:
   - {fileID: 659321269}
   - {fileID: 959316053}
-  - {fileID: 1376431707}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &291055174
@@ -1728,13 +1728,14 @@ GameObject:
   m_Component:
   - component: {fileID: 441083857}
   - component: {fileID: 441083858}
+  - component: {fileID: 441083859}
   m_Layer: 5
   m_Name: BasePanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &441083857
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1769,6 +1770,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   btns: []
+--- !u!225 &441083859
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 441083856}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &443660943
 GameObject:
   m_ObjectHideFlags: 0
@@ -2014,8 +2027,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 80}
-  m_SizeDelta: {x: 382, y: 120}
+  m_AnchoredPosition: {x: 0, y: 40}
+  m_SizeDelta: {x: 382, y: 136}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &488244563
 MonoBehaviour:
@@ -2093,9 +2106,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 39aa746f3071f456bbd5c4ef0b3c1993, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 7d8e590eae4549c48cbc6435582d38c4, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -2913,10 +2926,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 488244562}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0.16393848, y: 0.15257353}
+  m_AnchorMax: {x: 0.83606152, y: 0.84742647}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 256.751, y: 94.5}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &758501696
 MonoBehaviour:
@@ -3123,6 +3136,7 @@ Transform:
   - {fileID: 1284246183}
   - {fileID: 76534890}
   - {fileID: 155111139}
+  - {fileID: 3000000221}
   m_Father: {fileID: 974081975}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &803077019
@@ -3352,6 +3366,8 @@ MonoBehaviour:
   moveShoot: {fileID: 551942063}
   gameRoot: {fileID: 291055173}
   guidePanel: {fileID: 8445018085462804316}
+  gameplayHud: {fileID: 441083859}
+  screenLayout: {fileID: 8332731858348854676}
   streamMaterial: {fileID: 2100000, guid: 17af35473e1042aa8d92992f47d3e5f9, type: 2}
   streamWidth: 0.25
   emissionDuration: 1.8
@@ -3944,10 +3960,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 488244562}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0.17539267, y: 0.16911765}
+  m_AnchorMax: {x: 0.82460733, y: 0.69852941}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 256.751, y: 94.5}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &981985822
 MonoBehaviour:
@@ -3966,302 +3982,302 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 102b3b871858d40b3827e2d12570d3ec, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 0
     sprite: {fileID: 21300000, guid: 40ccd6913a8bb45479ca0f0c35f86149, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 1
     sprite: {fileID: 21300000, guid: 4bfe97a613a6b468ab7da6d1e1ceaa23, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 2
     sprite: {fileID: 21300000, guid: b4286579116ea43fcb3c75da7bce2f25, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 3
     sprite: {fileID: 21300000, guid: be48f76f0b0d245f4844ccbb128b86a0, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 4
     sprite: {fileID: 21300000, guid: b6b0682ae5cac4edd86e0971200e2e0a, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 5
     sprite: {fileID: 21300000, guid: fd4e7a8a188e745ec8525e6e07c8ee70, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 6
     sprite: {fileID: 21300000, guid: 77c145532860e494aaba63712053c30d, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 7
     sprite: {fileID: 21300000, guid: f6e32a07c64fe4bd3ba841c8b9bb243a, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 8
     sprite: {fileID: 21300000, guid: 14eb934130d324879ac98fa10a208487, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 9
     sprite: {fileID: 21300000, guid: 792a35a837c4a4554aa896c9937b1797, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 11
     sprite: {fileID: 21300000, guid: 1d8a8c0c8e44b499e834087feb029ec6, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 12
     sprite: {fileID: 21300000, guid: 60b1facb0fba44c2fbd312d301597c2c, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 13
     sprite: {fileID: 21300000, guid: eb58d17ef44474c479c24e08f37c42ed, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 14
     sprite: {fileID: 21300000, guid: 60e667a28987f4647b2111b61fdf606e, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 15
     sprite: {fileID: 21300000, guid: ae8033346abbb467db1947aed1b2ac95, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 16
     sprite: {fileID: 21300000, guid: 588badf606cd4420c8b74517a57d72ec, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 17
     sprite: {fileID: 21300000, guid: 08b8df90ea0e5440a828e34963459152, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 18
     sprite: {fileID: 21300000, guid: 701430886699b47b2bdab4e6f7be88e7, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 19
     sprite: {fileID: 21300000, guid: 0a5ae93320c0746f99b8dc7213cbd652, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 20
     sprite: {fileID: 21300000, guid: 3bc9cecf6dbf6461fa939422a65a57c4, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 21
     sprite: {fileID: 21300000, guid: dbc04ac1299aa4c97ab827549bd941d0, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 22
     sprite: {fileID: 21300000, guid: 7e15e0224bafd4a67ba25b18f5d21462, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 23
     sprite: {fileID: 21300000, guid: fa1c76bf7c4e440f6b69dec237940f56, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 24
     sprite: {fileID: 21300000, guid: 62cc8472ef96f47c993c4c7066024575, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 25
     sprite: {fileID: 21300000, guid: 525a107d9eadb45a7bcd039abb5b202d, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 26
     sprite: {fileID: 21300000, guid: 29d0aa91b07554b5a97ed395a2aaee9e, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 27
     sprite: {fileID: 21300000, guid: 4c3b68f91786f48caa858502573da016, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 28
     sprite: {fileID: 21300000, guid: 508789b94287847679a4949459676e5a, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 29
     sprite: {fileID: 21300000, guid: 4c0220115c87e4b09a696eddb37c56f5, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 30
     sprite: {fileID: 21300000, guid: 6eb5c672348fa4a998a769b4d6fb2dfb, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 31
     sprite: {fileID: 21300000, guid: f95618b10a3ba4d62af5e2db59748013, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 32
     sprite: {fileID: 21300000, guid: 92048d2f1d92540bc973fbe95f038fba, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 33
     sprite: {fileID: 21300000, guid: 68a09ad5330704f69b8564910101541e, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 34
     sprite: {fileID: 21300000, guid: 565031bd9a3d64d6099104058df63d6f, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 35
     sprite: {fileID: 21300000, guid: f4f377762b63b47119dd346f62f6e044, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 36
     sprite: {fileID: 21300000, guid: cb17ca3134d184e93b10f1555bb180e3, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 37
     sprite: {fileID: 21300000, guid: e042c3d7441c04e1198e0985302b8224, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 38
     sprite: {fileID: 21300000, guid: 1e2e2386270724a9085cb62342067248, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 39
     sprite: {fileID: 21300000, guid: 9d605a1a21a984200bf37b8d786846e0, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 40
     sprite: {fileID: 21300000, guid: 8edf96d102e7949ef8a0ec9e2949f164, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 41
     sprite: {fileID: 21300000, guid: dd855ae9b2d374deea11d91b45c315ff, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 42
     sprite: {fileID: 21300000, guid: b06431af06c9842e2be88fb85d7686d5, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 256.751, y: 94.5}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
 --- !u!114 &981985823
 MonoBehaviour:
@@ -5221,10 +5237,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1275558021}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -11.200085}
-  m_SizeDelta: {x: 320, y: 87}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1256859689
 MonoBehaviour:
@@ -5243,302 +5259,302 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 6ad7668b07c3746edaf8db7037cbd41c, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 484, y: 82}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 0
     sprite: {fileID: 21300000, guid: 4b4c37f30353847f5b9ecc16e938f54b, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 515, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 1
     sprite: {fileID: 21300000, guid: 629f6c48cf5c944218d05509f0fb51a4, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 275, y: 90}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 2
     sprite: {fileID: 21300000, guid: 0790dfcef91984056ade26dbd8ababa2, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 564, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 3
     sprite: {fileID: 21300000, guid: 21e248dd190b7491c939abdb65370414, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 413, y: 83}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 4
     sprite: {fileID: 21300000, guid: e06a1504a99d74016a749f0b0e29c5a1, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 491, y: 79}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 5
     sprite: {fileID: 21300000, guid: 01d2cc153f4bf4bd5bdbd6a948d44082, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 607, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 6
     sprite: {fileID: 21300000, guid: bb11a315ee39c40f183077bd7dc8fbd0, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 320, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 7
     sprite: {fileID: 21300000, guid: 10ac6ea90fe454540b4ba7599530f22f, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 449, y: 83}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 8
     sprite: {fileID: 21300000, guid: 057e90836fec443fd939ec31ee326ee6, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 520, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 9
     sprite: {fileID: 21300000, guid: 12268d4068d834a1d967d700bc509ed1, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 499, y: 81}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 11
     sprite: {fileID: 21300000, guid: 49890057d4ad14cfb93883bdcfc98094, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 324, y: 70}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 12
     sprite: {fileID: 21300000, guid: 3f14baca882c044399de0a387f6087f6, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 571, y: 82}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 13
     sprite: {fileID: 21300000, guid: a82694b9a38ee4bb387239a8d85a0d84, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 577, y: 71}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 14
     sprite: {fileID: 21300000, guid: 84d3142d228ef4b81acd05cd347c76db, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 570, y: 71}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 15
     sprite: {fileID: 21300000, guid: 165f5a1b131f9453eacd25fe931d6316, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 684, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 16
     sprite: {fileID: 21300000, guid: 9f934fb35ef5d482b80ad7232a1f5470, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 567, y: 82}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 17
     sprite: {fileID: 21300000, guid: 52c3e4239a8f247df866ab28bed74272, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 436, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 18
     sprite: {fileID: 21300000, guid: 89e4669fe3e55496ca7919de6a1eec86, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 662, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 19
     sprite: {fileID: 21300000, guid: 2b3a329f8c9b54319a09f1748458243d, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 494, y: 82}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 20
     sprite: {fileID: 21300000, guid: 3d9a8ded0e2b94097a095ee9b9da25d9, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 577, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 21
     sprite: {fileID: 21300000, guid: 88a4e9ce2f22f42bb90abdf1a0834f3f, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 716, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 22
     sprite: {fileID: 21300000, guid: bfb203d2ff95146e58a570ae0eaeedff, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 490, y: 83}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 23
     sprite: {fileID: 21300000, guid: 9dcbbbe360f4f45b19812225cce6787d, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 474, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 24
     sprite: {fileID: 21300000, guid: 83f7e39187b194a458836e79d31dcf7b, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 535, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 25
     sprite: {fileID: 21300000, guid: 54bf31b2b03e64f3291f1557de3a42a9, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 653, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 26
     sprite: {fileID: 21300000, guid: 284561ca7d4814aababcfb5e39358bf0, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 500, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 27
     sprite: {fileID: 21300000, guid: 8d8b25e806f3244a691790a0b4cd4692, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 622, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 28
     sprite: {fileID: 21300000, guid: 73f1b5dad76fd46c59c0288d4cc6dfe3, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 548, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 29
     sprite: {fileID: 21300000, guid: 3ed38e8001ec84de0a1a4f3b67ab76cf, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 688, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 30
     sprite: {fileID: 21300000, guid: 4982089579cfd4deeb39edd4d2620370, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 673, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 31
     sprite: {fileID: 21300000, guid: ee3f31c5bc68f4b01a07b29f7e64b51d, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 516, y: 83}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 32
     sprite: {fileID: 21300000, guid: 62fb2edd0b2854026a7c7ba87c50997b, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 476, y: 83}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 33
     sprite: {fileID: 21300000, guid: db63faacd08ad4e66bf33793c610a613, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 482, y: 71}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 34
     sprite: {fileID: 21300000, guid: a2e89106906ba43918eaa53d42e2b072, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 606, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 35
     sprite: {fileID: 21300000, guid: 8655ff6d859484c2cacdbcd22ed9a648, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 556, y: 71}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 36
     sprite: {fileID: 21300000, guid: 46c54b0cc358a48a996fd0a10b3159cd, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 381, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 37
     sprite: {fileID: 21300000, guid: ab39547ec330c42898efab73c6d8b097, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 425, y: 83}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 38
     sprite: {fileID: 21300000, guid: 5e0a215125fec404898a310ddca9e35a, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 703, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 39
     sprite: {fileID: 21300000, guid: f4336c429b87145f2bb07164cad2a3ec, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 587, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 40
     sprite: {fileID: 21300000, guid: 41b63d47d33fd4335a68a4dface147bb, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 320, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 41
     sprite: {fileID: 21300000, guid: c62f0744a19b54418ae85c1a8dd69e8d, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 320, y: 87}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
   - language: 42
     sprite: {fileID: 21300000, guid: 294bcac8f4f50424d9d0bce4221ccc1a, type: 3}
     preserveAspect: 1
     imageType: 0
-    overrideSize: 1
-    sizeDelta: {x: 642, y: 156}
+    overrideSize: 0
+    sizeDelta: {x: 0, y: 0}
     material: {fileID: 0}
 --- !u!114 &1256859690
 MonoBehaviour:
@@ -5560,9 +5576,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 6ad7668b07c3746edaf8db7037cbd41c, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -5677,7 +5693,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1275558021
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5696,9 +5712,9 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -80}
-  m_SizeDelta: {x: 624, y: 166.40002}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -115}
+  m_SizeDelta: {x: 536.544, y: 120.06}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &1275558022
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -5856,10 +5872,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1275558021}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -84.2}
-  m_SizeDelta: {x: 558.91, y: 111.67}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1337523310
 MonoBehaviour:
@@ -5890,97 +5906,91 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   languageTexts:
   - language: 10
-    text: Try to solve this
+    text: "Only 1% Can Beat This Christmas Challenge!"
   - language: 0
-    text: Probeer dit oplos
+    text: "Net 1% kan di\u00e9 Kersuitdaging baasraak!"
   - language: 1
-    text: "\u062D\u0627\u0648\u0644 \u062D\u0644 \u0647\u0630\u0627"
+    text: "\u0641\u0642\u0637 \u0661\u066a \u064a\u0645\u0643\u0646\u0647\u0645 \u0627\u062c\u062a\u064a\u0627\u0632 \u062a\u062d\u062f\u064a \u0639\u064a\u062f \u0627\u0644\u0645\u064a\u0644\u0627\u062f \u0647\u0630\u0627!"
   - language: 2
-    text: Saiatu hau ebazten
+    text: "% 1ek baino ez du Gabonetako erronka hau gainditzen!"
   - language: 3
-    text: "\u041F\u0430\u0441\u043F\u0440\u0430\u0431\u0443\u0439\u0446\u0435 \u0432\u044B\u0440\u0430\u0448\u044B\u0446\u044C
-      \u0433\u044D\u0442\u0430"
+    text: "\u0422\u043e\u043b\u044c\u043a\u0456 1% \u043c\u043e\u0436\u0430 \u043f\u0440\u0430\u0439\u0441\u0446\u0456 \u0433\u044d\u0442\u0430\u0435 \u043a\u0430\u043b\u044f\u0434\u043d\u0430\u0435 \u0432\u044b\u043f\u0440\u0430\u0431\u0430\u0432\u0430\u043d\u043d\u0435!"
   - language: 4
-    text: "\u041E\u043F\u0438\u0442\u0430\u0439 \u0441\u0435 \u0434\u0430 \u0433\u043E
-      \u0440\u0435\u0448\u0438\u0448"
+    text: "\u0421\u0430\u043c\u043e 1% \u043c\u043e\u0433\u0430\u0442 \u0434\u0430 \u0441\u0435 \u0441\u043f\u0440\u0430\u0432\u044f\u0442 \u0441 \u0442\u043e\u0432\u0430 \u043a\u043e\u043b\u0435\u0434\u043d\u043e \u043f\u0440\u0435\u0434\u0438\u0437\u0432\u0438\u043a\u0430\u0442\u0435\u043b\u0441\u0442\u0432\u043e!"
   - language: 5
-    text: "Intenta resoldre aix\xF2"
+    text: "Nom\u00e9s l\u20191% pot superar aquest repte de Nadal!"
   - language: 6
-    text: "\u8BD5\u7740\u89E3\u5F00\u5B83"
+    text: "\u53ea\u6709 1% \u7684\u4eba\u80fd\u901a\u8fc7 \u8fd9\u573a\u5723\u8bde\u6311\u6218\uff01"
   - language: 7
-    text: "Zkus to vy\u0159e\u0161it"
+    text: "Jen 1 % zvl\u00e1dne tuhle v\u00e1no\u010dn\u00ed v\u00fdzvu!"
   - language: 8
-    text: "Pr\xF8v at l\xF8se dette"
+    text: "Kun 1 % kan klare denne juleudfordring!"
   - language: 9
-    text: Probeer dit op te lossen
+    text: "Slechts 1% kan deze kerstuitdaging aan!"
   - language: 11
-    text: Proovi see lahendada
+    text: "Vaid 1% suudab selle j\u00f5uluv\u00e4ljakutse l\u00e4bida!"
   - language: 12
-    text: Royn at loysa hetta
+    text: "Bara 1% kl\u00e1ra hesa j\u00f3laavbj\u00f3\u00f0ingina!"
   - language: 13
-    text: "Yrit\xE4 ratkaista t\xE4m\xE4"
+    text: "Vain 1 % selvitt\u00e4\u00e4 t\u00e4m\u00e4n jouluhaasteen!"
   - language: 14
-    text: "Essaie de r\xE9soudre \xE7a"
+    text: "Seuls 1 % rel\u00e8vent ce d\u00e9fi de No\u00ebl !"
   - language: 15
-    text: "Versuche, das zu l\xF6sen"
+    text: "Nur 1 % schaffen diese Weihnachts-Challenge!"
   - language: 16
-    text: "\u03A0\u03C1\u03BF\u03C3\u03C0\u03AC\u03B8\u03B7\u03C3\u03B5 \u03BD\u03B1
-      \u03C4\u03BF \u03BB\u03CD\u03C3\u03B5\u03B9\u03C2"
+    text: "\u039c\u03cc\u03bd\u03bf \u03c4\u03bf 1% \u03be\u03b5\u03c0\u03b5\u03c1\u03bd\u03ac \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c7\u03c1\u03b9\u03c3\u03c4\u03bf\u03c5\u03b3\u03b5\u03bd\u03bd\u03b9\u03ac\u03c4\u03b9\u03ba\u03b7 \u03c0\u03c1\u03cc\u03ba\u03bb\u03b7\u03c3\u03b7!"
   - language: 17
-    text: "\u05E0\u05E1\u05D5 \u05DC\u05E4\u05EA\u05D5\u05E8 \u05D0\u05EA \u05D6\u05D4"
+    text: "\u05e8\u05e7 1% \u05de\u05e6\u05dc\u05d9\u05d7\u05d9\u05dd \u05dc\u05e2\u05d1\u05d5\u05e8 \u05d0\u05ea\u05d2\u05e8 \u05d7\u05d2 \u05d4\u05de\u05d5\u05dc\u05d3 \u05d4\u05d6\u05d4!"
   - language: 18
-    text: "Pr\xF3b\xE1ld megoldani ezt"
+    text: "Csak 1% tudja teljes\u00edteni ezt a kar\u00e1csonyi kih\u00edv\u00e1st!"
   - language: 19
-    text: "Reyndu a\xF0 leysa \xFEetta"
+    text: "A\u00f0eins 1% r\u00e1\u00f0a vi\u00f0 \u00feessa j\u00f3la\u00e1skorun!"
   - language: 20
-    text: Coba selesaikan ini
+    text: "Hanya 1% yang bisa menaklukkan tantangan Natal ini!"
   - language: 21
-    text: Prova a risolvere questo
+    text: "Solo l\u20191% riesce a superare questa sfida di Natale!"
   - language: 22
-    text: "\u3053\u308C\u3092\u89E3\u3044\u3066\u307F\u3066"
+    text: "\u30af\u30ea\u30b9\u30de\u30b9\u30c1\u30e3\u30ec\u30f3\u30b8\u3092 \u30af\u30ea\u30a2\u3067\u304d\u308b\u306e\u306f\u308f\u305a\u304b1%\uff01"
   - language: 23
-    text: "\uC774\uAC78 \uD480\uC5B4 \uBCF4\uC138\uC694"
+    text: "\ub2e8 1%\ub9cc\uc774 \uc774 \ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucc4c\ub9b0\uc9c0\ub97c \uae70 \uc218 \uc788\uc5b4\uc694!"
   - language: 24
-    text: "M\u0113\u0123ini to atrisin\u0101t"
+    text: "Tikai 1 % sp\u0113j p\u0101rvar\u0113t \u0161o Ziemassv\u0113tku izaicin\u0101jumu!"
   - language: 25
-    text: "Pabandyk tai i\u0161spr\u0119sti"
+    text: "Tik 1 % gali \u012fveikti \u0161\u012f kal\u0117din\u012f i\u0161\u0161\u016bk\u012f!"
   - language: 26
-    text: "Pr\xF8v \xE5 l\xF8se dette"
+    text: "Bare 1 % klarer denne juleutfordringen!"
   - language: 27
-    text: "Spr\xF3buj to rozwi\u0105za\u0107"
+    text: "Tylko 1% poradzi sobie z tym \u015bwi\u0105tecznym wyzwaniem!"
   - language: 28
-    text: Tente resolver isto
+    text: "S\u00f3 1% consegue superar este desafio de Natal!"
   - language: 29
-    text: "\xCEncearc\u0103 s\u0103 rezolvi asta"
+    text: "Doar 1% pot trece de aceast\u0103 provocare de Cr\u0103ciun!"
   - language: 30
-    text: "\u041F\u043E\u043F\u0440\u043E\u0431\u0443\u0439 \u0440\u0435\u0448\u0438\u0442\u044C
-      \u044D\u0442\u043E"
+    text: "\u0422\u043e\u043b\u044c\u043a\u043e 1% \u0441\u043f\u0440\u0430\u0432\u0438\u0442\u0441\u044f \u0441 \u044d\u0442\u0438\u043c \u0440\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0435\u043d\u0441\u043a\u0438\u043c \u0438\u0441\u043f\u044b\u0442\u0430\u043d\u0438\u0435\u043c!"
   - language: 31
-    text: "Poku\u0161aj to rije\u0161iti"
+    text: "Samo 1 % mo\u017ee svladati ovaj bo\u017ei\u0107ni izazov!"
   - language: 32
-    text: "Sk\xFAs to vyrie\u0161i\u0165"
+    text: "T\u00fato viano\u010dn\u00fa v\u00fdzvu zvl\u00e1dne len 1 %!"
   - language: 33
-    text: "Poskusi to re\u0161iti"
+    text: "Le 1 % jih premaga ta bo\u017ei\u010dni izziv!"
   - language: 34
-    text: Intenta resolver esto
+    text: "\u00a1Solo el 1 % puede superar este reto navide\u00f1o!"
   - language: 35
-    text: "F\xF6rs\xF6k att l\xF6sa det h\xE4r"
+    text: "Bara 1 % klarar den h\u00e4r julutmaningen!"
   - language: 36
-    text: "\u0E25\u0E2D\u0E07\u0E41\u0E01\u0E49\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E19\u0E35\u0E49"
+    text: "\u0e21\u0e35\u0e40\u0e1e\u0e35\u0e22\u0e07 1% \u0e17\u0e35\u0e48\u0e1c\u0e48\u0e32\u0e19 \u0e20\u0e32\u0e23\u0e01\u0e34\u0e08\u0e17\u0e49\u0e32\u0e17\u0e32\u0e22\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e4c\u0e21\u0e32\u0e2a\u0e19\u0e35\u0e49\u0e44\u0e14\u0e49!"
   - language: 37
-    text: "Bunu \xE7\xF6zmeyi dene"
+    text: "Bu Noel m\u00fccadelesini sadece %1 tamamlayabilir!"
   - language: 38
-    text: "\u0421\u043F\u0440\u043E\u0431\u0443\u0439 \u0440\u043E\u0437\u0432'\u044F\u0437\u0430\u0442\u0438
-      \u0446\u0435"
+    text: "\u041b\u0438\u0448\u0435 1% \u0437\u0434\u043e\u043b\u0430\u0454 \u0446\u0435 \u0440\u0456\u0437\u0434\u0432\u044f\u043d\u0435 \u0432\u0438\u043f\u0440\u043e\u0431\u0443\u0432\u0430\u043d\u043d\u044f!"
   - language: 39
-    text: "H\xE3y th\u1EED gi\u1EA3i c\xE1i n\xE0y"
+    text: "Ch\u1ec9 1% c\u00f3 th\u1ec3 v\u01b0\u1ee3t qua th\u1eed th\u00e1ch Gi\u00e1ng sinh n\u00e0y!"
   - language: 40
-    text: "\u8BD5\u7740\u89E3\u5F00\u5B83"
+    text: "\u53ea\u6709 1% \u7684\u4eba\u80fd\u901a\u8fc7 \u8fd9\u573a\u5723\u8bde\u6311\u6218\uff01"
   - language: 41
-    text: "\u8A66\u8457\u89E3\u958B\u5B83"
+    text: "\u53ea\u6709 1% \u7684\u4eba\u80fd\u901a\u904e \u9019\u5834\u8056\u8a95\u6311\u6230\uff01"
   - language: 42
-    text: "\u0907\u0938\u0947 \u0939\u0932 \u0915\u0930\u0928\u0947 \u0915\u0940
-      \u0915\u094B\u0936\u093F\u0936 \u0915\u0930\u0947\u0902"
+    text: "\u0938\u093f\u0930\u094d\u092b\u093c 1% \u0932\u094b\u0917 \u0939\u0940 \u0907\u0938 \u0915\u094d\u0930\u093f\u0938\u092e\u0938 \u091a\u0941\u0928\u094c\u0924\u0940 \u0915\u094b \u092a\u093e\u0930 \u0915\u0930 \u092a\u093e\u0924\u0947 \u0939\u0948\u0902!"
 --- !u!114 &1337523312
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6014,7 +6024,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Try to solve this
+  m_Text: Only 1% Can Beat This Christmas Challenge!
 --- !u!222 &1337523313
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6201,9 +6211,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1376431707}
   - component: {fileID: 1376431708}
-  - component: {fileID: 3000000201}
   m_Layer: 0
-  m_Name: Square
+  m_Name: Christmas Table
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6218,11 +6227,11 @@ Transform:
   m_GameObject: {fileID: 1376431706}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -997.1553, y: -1007.38, z: -1198.4583}
-  m_LocalScale: {x: 0.62570906, y: 0.58112776, z: 0.62303}
+  m_LocalPosition: {x: 0, y: -10, z: 0}
+  m_LocalScale: {x: 1.0546875, y: 2.3448276, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 291055173}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1376431708
 SpriteRenderer:
@@ -6264,8 +6273,8 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: d67c90cdb93484dbdbb65081128a5945, type: 3}
+  m_SortingOrder: -10
+  m_Sprite: {fileID: 21300000, guid: e676498d480d4c56b3dd668575f2d949, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6276,20 +6285,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &3000000201
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1376431706}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: de35ced0896e49f79a0fffc3abe2d032, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
-  targetCamera: {fileID: 510878941}
-  edgeOverlapWorld: 0.05
 --- !u!1 &1379248742
 GameObject:
   m_ObjectHideFlags: 0
@@ -6354,6 +6349,7 @@ Transform:
   - {fileID: 1744010807}
   - {fileID: 443660944}
   - {fileID: 412349085}
+  - {fileID: 3000000230}
   m_Father: {fileID: 343433278}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1392192275
@@ -7060,6 +7056,7 @@ Transform:
   - {fileID: 1548221397}
   - {fileID: 1803038400}
   - {fileID: 1513956066}
+  - {fileID: 3000000224}
   m_Father: {fileID: 607252728}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1525217408
@@ -8658,6 +8655,7 @@ Transform:
   - {fileID: 3000000002}
   - {fileID: 1499914199}
   - {fileID: 246132596}
+  - {fileID: 3000000233}
   m_Father: {fileID: 3000000020}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3000000006
@@ -9562,6 +9560,7 @@ Transform:
   - {fileID: 3000000097}
   - {fileID: 1090958412}
   - {fileID: 1965853211}
+  - {fileID: 3000000236}
   m_Father: {fileID: 3000000063}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3000000089
@@ -9913,7 +9912,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8dc32e979da604ac597394b639b4df14, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 6cd6215b8bdc46c6b62c33aded9e9f83, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10063,16 +10062,16 @@ RectTransform:
   m_GameObject: {fileID: 200856503018351478}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.6, y: 0.6, z: 0.6}
+  m_LocalScale: {x: 0.75, y: 0.75, z: 0.75}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4534867439540313434}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 54, y: -49.1}
-  m_SizeDelta: {x: 238, y: 238}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -12.62324, y: 16.08129}
+  m_SizeDelta: {x: 132.1875, y: 235}
+  m_Pivot: {x: 0.27314815, y: 0.9921875}
 --- !u!223 &8332731858348854675
 Canvas:
   m_ObjectHideFlags: 0
@@ -10112,12 +10111,25 @@ MonoBehaviour:
   gameRoot: {fileID: 0}
   bottomUi: {fileID: 488244562}
   targetCamera: {fileID: 510878941}
+  backdrop: {fileID: 3000000212}
+  portraitBackdrop: {fileID: 21300000, guid: ec08f29375b04c71836f554b925a43fb, type: 3}
+  landscapeBackdrop: {fileID: 21300000, guid: 0815db699c0f4463b98a88a33d024693, type: 3}
+  tabletop: {fileID: 1376431708}
+  portraitTabletop: {fileID: 21300000, guid: e676498d480d4c56b3dd668575f2d949, type: 3}
+  landscapeTabletop: {fileID: 21300000, guid: 5023938c6f7f41c0afec4785668d2146, type: 3}
+  tabletopSurfaceY: -3.28
   topUiLayout:
-    portraitAnchoredPosition: {x: 0, y: 0}
-    landscapeAnchoredPosition: {x: 0, y: 0}
+    portraitAnchoredPosition: {x: 0, y: -115}
+    landscapeAnchoredPosition: {x: 0, y: 50}
+    portraitWidthFraction: 0.7452
+    landscapeWidthFraction: 0.19458
+    maxWidth: 536.544
   bottomUiLayout:
     portraitAnchoredPosition: {x: 0, y: 40}
-    landscapeAnchoredPosition: {x: -150, y: 0}
+    landscapeAnchoredPosition: {x: -154.71, y: 50}
+  landscapeSideInsetFraction: 0.1
+  portraitButtonSize: {x: 382, y: 136}
+  landscapeButtonSizeMultiplier: 1.35
   cameraAdaptMode: 0
   cameraLayout:
     portraitFieldOfView: 60
@@ -10163,8 +10175,596 @@ MonoBehaviour:
   shrinkDuration: 0.35
   hideDuration: 0.3
   loopInterval: 0.5
-  shownScale: 0.67
-  shrinkScale: 0.5
+  shownScale: 1
+  shrinkScale: 0.9
+--- !u!1 &3000000210
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3000000211}
+  - component: {fileID: 3000000212}
+  m_Layer: 0
+  m_Name: Christmas Background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3000000211
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000210}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.171875, y: 1.171875, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3000000212
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000210}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: -20
+  m_Sprite: {fileID: 21300000, guid: ec08f29375b04c71836f554b925a43fb, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &3000000220
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3000000221}
+  - component: {fileID: 3000000222}
+  m_Layer: 0
+  m_Name: Christmas Bow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3000000221
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000220}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.002, y: -4.48, z: 0}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 803077018}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3000000222
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000220}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 1809926151
+  m_SortingLayer: 2
+  m_SortingOrder: 103
+  m_Sprite: {fileID: 21300000, guid: 5b0190a9cf8e4f7cad2ed0417f4c6b57, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &3000000223
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3000000224}
+  - component: {fileID: 3000000225}
+  m_Layer: 0
+  m_Name: Christmas Bow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3000000224
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000223}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: -4.48, z: 0}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1525217407}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3000000225
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000223}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 1809926151
+  m_SortingLayer: 2
+  m_SortingOrder: 103
+  m_Sprite: {fileID: 21300000, guid: 5b0190a9cf8e4f7cad2ed0417f4c6b57, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &3000000226
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3000000227}
+  - component: {fileID: 3000000228}
+  m_Layer: 0
+  m_Name: Christmas Bow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3000000227
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000226}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.01, y: -4.48, z: 0}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 125976618}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3000000228
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000226}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 1809926151
+  m_SortingLayer: 2
+  m_SortingOrder: 103
+  m_Sprite: {fileID: 21300000, guid: 5b0190a9cf8e4f7cad2ed0417f4c6b57, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &3000000229
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3000000230}
+  - component: {fileID: 3000000231}
+  m_Layer: 0
+  m_Name: Christmas Bow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3000000230
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000229}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.005, y: -4.48, z: 0}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1392192274}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3000000231
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000229}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 1809926151
+  m_SortingLayer: 2
+  m_SortingOrder: 103
+  m_Sprite: {fileID: 21300000, guid: 5b0190a9cf8e4f7cad2ed0417f4c6b57, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &3000000232
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3000000233}
+  - component: {fileID: 3000000234}
+  m_Layer: 0
+  m_Name: Christmas Bow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3000000233
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000232}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: -4.48, z: 0}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3000000005}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3000000234
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000232}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 1809926151
+  m_SortingLayer: 2
+  m_SortingOrder: 103
+  m_Sprite: {fileID: 21300000, guid: 5b0190a9cf8e4f7cad2ed0417f4c6b57, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &3000000235
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3000000236}
+  - component: {fileID: 3000000237}
+  m_Layer: 0
+  m_Name: Christmas Bow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3000000236
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000235}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.015, y: -4.48, z: 0}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3000000088}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3000000237
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000000235}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 1809926151
+  m_SortingLayer: 2
+  m_SortingOrder: 103
+  m_Sprite: {fileID: 21300000, guid: 5b0190a9cf8e4f7cad2ed0417f4c6b57, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -10176,3 +10776,5 @@ SceneRoots:
   - {fileID: 1431844984}
   - {fileID: 226153919}
   - {fileID: 837172186}
+  - {fileID: 3000000211}
+  - {fileID: 1376431707}

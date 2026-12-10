@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "9a14ddbd688ed47209c467f14b1df537",
-    "applicationID": 39134,
-    "creativeName": "发射水滴版",
+    "applicationID": 34262,
+    "creativeName": "圣诞节",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -163,9 +163,9 @@
         "minify": true,
         "forceUncompressed": false,
         "forceBase64": false,
-        "graphicsConstraint": 24,
+        "graphicsConstraint": 28,
         "genericCheck": true,
-        "disableAntiAliasing": true,
+        "disableAntiAliasing": false,
         "forceStableRandomSeed": false,
         "unusedModules": [
             {
@@ -18021,11 +18021,11 @@
                     },
                     {
                         "name": "sizeDelta#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "rect#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "cachedRect#get",
@@ -25741,7 +25741,7 @@
                     },
                     {
                         "name": "interactable#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "interactable#set",
@@ -30268,6 +30268,10 @@
                     {
                         "name": "SetBoardEntryInProgress",
                         "excluded": false
+                    },
+                    {
+                        "name": "ReportChallengeProgress",
+                        "excluded": false
                     }
                 ]
             },
@@ -30318,15 +30322,23 @@
                         "excluded": false
                     },
                     {
-                        "name": "SetAnchors",
-                        "excluded": false
-                    },
-                    {
                         "name": "ApplyCurrentLayout",
                         "excluded": true
                     },
                     {
                         "name": "GetOrthographicSizeForMinWidth",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FitSprite",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetTabletopEntryProgress",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FitScenery",
                         "excluded": false
                     }
                 ]
@@ -34600,23 +34612,35 @@
                 ]
             },
             {
-                "className": "SpriteFillCameraWidth",
+                "className": "PlayableEvents",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
-                        "name": "init",
+                        "name": "Started",
                         "excluded": false
                     },
                     {
-                        "name": "OnEnable",
+                        "name": "Progress25",
                         "excluded": false
                     },
                     {
-                        "name": "LateUpdate",
+                        "name": "Progress50",
                         "excluded": false
                     },
                     {
-                        "name": "FitWidth",
+                        "name": "Progress75",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Solved",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CtaClicked",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Emit",
                         "excluded": false
                     }
                 ]
