@@ -22,7 +22,7 @@
 
 实际输入限制：Unity 自动化测试通过调用点击处理方法和引导射线检查验证交互。原网页用实际浏览器鼠标点击验证。Codex 原生鼠标点击在本次 Unity 会话未触发引导，工具操作期间编辑器焦点状态异常；原因尚未确定，真实 Unity 鼠标输入不能标记为通过。尚未重新导出并验证 PlayWorks 包。
 
-原版中红色球对应 Green 枚举，满管后蜡烛呈绿色；已在原网页实际运行确认，保留该行为。5 个禁用的 MLT_TextSwitch 未导入 translationJsonText，当前可见本地化由 MLT_ImageSwitch 图片承担；完整源字段保留在 SourceScene.json。
+原网页的红球使用 Green 枚举，短管满管时显示绿蜡烛。当前模板保留该枚举，调色板已将该色位的选中发光和短管蜡烛设为红色。5 个禁用的 MLT_TextSwitch 未导入 translationJsonText，当前可见本地化由 MLT_ImageSwitch 图片承担；完整源字段保留在 SourceScene.json。
 
 ## 重建与复测
 

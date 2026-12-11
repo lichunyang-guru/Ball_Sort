@@ -554,6 +554,7 @@ public class TubeView : MonoBehaviour
         {
             lazhuRenderer.sprite = spriteOverride;
             lazhuLocalBottomOffset = spriteOverride.bounds.min.y;
+            if (isLongTube) lazhuRenderer.color = new Color(1f, 1f, 1f, initialLazhuColor.a);
         }
         if (isLongTube) return;
 

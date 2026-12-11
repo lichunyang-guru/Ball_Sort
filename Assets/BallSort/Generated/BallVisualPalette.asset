@@ -16,7 +16,8 @@ MonoBehaviour:
   - color: 2
     sprite: {fileID: 21300000, guid: efc2629c137b84d3fb9840ef1f21e420, type: 3}
     lazhuSprite: {fileID: 21300000, guid: 02c45b10ebb3943368362d7dd1942d4f, type: 3}
-    tint: {r: 0.08627451, g: 0.7294118, b: 0.12941177, a: 1}
+    longTubeCandleSprite: {fileID: 21300000, guid: 4b75d7596b70046a78a966641aa451b0, type: 3}
+    tint: {r: 0.8980392, g: 0.16076297, b: 0.1215686, a: 1}
   - color: 3
     sprite: {fileID: 21300000, guid: e4539f0d1e1b848c7a8d50c2fb7d196b, type: 3}
     lazhuSprite: {fileID: 21300000, guid: 02c45b10ebb3943368362d7dd1942d4f, type: 3}
@@ -24,6 +25,7 @@ MonoBehaviour:
   - color: 5
     sprite: {fileID: 21300000, guid: 346d6e1bad86840f5918f4d8a4167fe6, type: 3}
     lazhuSprite: {fileID: 0}
+    longTubeCandleSprite: {fileID: 21300000, guid: 4b75d7596b70046a78a966641aa451b0, type: 3}
     tint: {r: 0.8980392, g: 0.16076297, b: 0.1215686, a: 1}
   - color: 1
     sprite: {fileID: 21300000, guid: 75bd172c0b36e4c77be1d05699e1a979, type: 3}

@@ -401,9 +401,10 @@ public class GameController : MonoBehaviour
 
     private Sprite ResolveCompletedLazhuSprite(TubeView tubeView, BallColorType color)
     {
-        if (tubeView == null || tubeView.IsLongTube) return null;
+        if (tubeView == null) return null;
         BallVisualPalette.BallVisualEntry entry = null;
         if (ballVisualPalette != null) ballVisualPalette.TryGetVisual(color, out entry);
+        if (tubeView.IsLongTube) return entry != null ? entry.longTubeCandleSprite : null;
         // Black uses an already shaded candle sprite; a ball texture override must not replace it with the white template.
         if (color == BallColorType.Black && entry != null && entry.lazhuSprite != null)
             return entry.lazhuSprite;
