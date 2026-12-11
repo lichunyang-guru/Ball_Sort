@@ -8,8 +8,6 @@ public class EndPanel : MonoBehaviour
     private CanvasGroup canvasGroup;
     private Vector3 originalScale;
     private Sequence showSequence;
-    private float openTime;
-    private bool autoDownloadPending;
 
     private void Awake()
     {
@@ -21,8 +19,6 @@ public class EndPanel : MonoBehaviour
 
     private void OnEnable()
     {
-        openTime = 0f;
-        autoDownloadPending = true;
         showSequence?.Kill();
         transform.localScale = originalScale * 0.8f;
         canvasGroup.alpha = 0f;
@@ -33,23 +29,14 @@ public class EndPanel : MonoBehaviour
 
     private void OnDisable()
     {
-        autoDownloadPending = false;
         showSequence?.Kill();
         showSequence = null;
         transform.localScale = originalScale;
         canvasGroup.alpha = 1f;
     }
 
-    private void Update()
-    {
-        if (!autoDownloadPending) return;
-        openTime += Time.unscaledDeltaTime;
-        if (openTime >= 3f) Download();
-    }
-
     public void Download()
     {
-        autoDownloadPending = false;
         Utils.OpenStore();
     }
 

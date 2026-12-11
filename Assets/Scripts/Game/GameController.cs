@@ -166,7 +166,7 @@ public class GameController : MonoBehaviour
     private void Update()
     {
         if (!TryGetPressedScreenPosition(out Vector2 screenPosition)) return;
-        //if (Utils.HasStoreJumped) Utils.OpenStore();
+        if (Utils.HasStoreJumped) Utils.OpenStore();
         if (gamePhase == GamePhase.Win || introDropInProgress) return;
 
         if (!TryRaycastTube(screenPosition, out TubeView tubeView))
@@ -401,8 +401,7 @@ public class GameController : MonoBehaviour
 
     private Sprite ResolveCompletedLazhuSprite(TubeView tubeView, BallColorType color)
     {
-        if (tubeView == null || tubeView.IsLongTube
-            || (color != BallColorType.Black && color != BallColorType.White && color != BallColorType.Green)) return null;
+        if (tubeView == null || tubeView.IsLongTube) return null;
         BallVisualPalette.BallVisualEntry entry = null;
         if (ballVisualPalette != null) ballVisualPalette.TryGetVisual(color, out entry);
         // Black uses an already shaded candle sprite; a ball texture override must not replace it with the white template.

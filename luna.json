@@ -82,7 +82,7 @@
             "externalJSLibraries": [],
             "scriptingDefines": [],
             "msbuildVersion": "16.10",
-            "monoVersion": "10.0.9",
+            "monoVersion": "9.0.6",
             "dotnetVersion": ""
         },
         "assets": {
@@ -163,7 +163,7 @@
         "minify": true,
         "forceUncompressed": false,
         "forceBase64": false,
-        "graphicsConstraint": 24,
+        "graphicsConstraint": 28,
         "genericCheck": true,
         "disableAntiAliasing": false,
         "forceStableRandomSeed": false,
@@ -24063,7 +24063,7 @@
                     },
                     {
                         "name": "Duration",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Elapsed",
@@ -31122,6 +31122,10 @@
                     {
                         "name": "ResetSession",
                         "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
                     }
                 ]
             },
@@ -34746,10 +34750,6 @@
                         "excluded": true
                     },
                     {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
                         "name": "Download",
                         "excluded": false
                     },
@@ -34969,7 +34969,7 @@
             "enabled": false
         },
         "playerPrefs": true,
-        "enableStaticBatching": false,
+        "enableStaticBatching": true,
         "enableDynamicBatching": true,
         "forceSourcesBasedCompilation": false
     },

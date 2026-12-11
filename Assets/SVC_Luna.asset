@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -777816280, guid: f0cb0c9f29381414cbfcb15b0f9fcd33, type: 3}
+  m_Script: {fileID: -777816280, guid: 5596caf8ba0724cfe9c72c4bd1dfd71b, type: 3}
   m_Name: SVC_Luna
   m_EditorClassIdentifier: 
   _svcLunaVersion: 4
@@ -182,7 +182,7 @@ MonoBehaviour:
       "\L\u2025": []
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 1047
+  version: 1064
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0

@@ -8,6 +8,8 @@ public class TubeView : MonoBehaviour
     private const int TubeBackSortingGap = 2;
 
     [SerializeField] private bool isLongTube;
+    [Tooltip("长管满管时同时播放的特效片段。播完最后一个后进入结算。")]
+    [SerializeField] private AnimationClip[] completionClips;
 
     [Header("Refs")]
     [Tooltip("用于接收点击射线的碰撞体；为空时 Reset/OnValidate 会尝试自动获取。")]
@@ -22,6 +24,8 @@ public class TubeView : MonoBehaviour
     [SerializeField] private Transform slotRoot;
     [Tooltip("小球槽位列表，通常由 slotRoot 自动收集。")]
     [SerializeField] private List<Transform> slotAnchors = new List<Transform>();
+    [Tooltip("可装球数上限。设为 0 时使用全部槽位。")]
+    [SerializeField, Min(0)] private int capacityLimit;
     [Tooltip("运行时小球挂载的父节点；为空时使用当前试管节点。")]
     [SerializeField] private Transform ballContainer;
     [Tooltip("试管被选中时显示的标记对象。")]
@@ -78,7 +82,7 @@ public class TubeView : MonoBehaviour
     public Transform SourceWaypointAnchor => sourceWaypointAnchor;
     public Transform TargetWaypointAnchor => targetWaypointAnchor;
     public Transform BallContainer => ballContainer != null ? ballContainer : transform;
-    public int Capacity => slotAnchors.Count;
+    public int Capacity => capacityLimit > 0 ? Mathf.Min(capacityLimit, slotAnchors.Count) : slotAnchors.Count;
     public int BallSortingOrder => ballSortingOrder;
     public IReadOnlyList<BallView> RuntimeBallViews => runtimeBallViews;
     public BallColorType LastCompletedColor => lastCompletedColor;
@@ -410,6 +414,15 @@ public class TubeView : MonoBehaviour
         if (lazhuTween != null)
         {
             completeSequence.Insert(0f, lazhuTween);
+        }
+
+        if (isLongTube && completionClips != null)
+        {
+            float revealDuration = completeSequence.Duration();
+            float endTime = revealDuration;
+            foreach (AnimationClip clip in completionClips)
+                if (clip != null) endTime = Mathf.Max(endTime, clip.length);
+            if (endTime > revealDuration) completeSequence.AppendInterval(endTime - revealDuration);
         }
 
         return completeSequence;

@@ -19,7 +19,7 @@ MonoBehaviour:
     tint: {r: 0.08627451, g: 0.7294118, b: 0.12941177, a: 1}
   - color: 3
     sprite: {fileID: 21300000, guid: e4539f0d1e1b848c7a8d50c2fb7d196b, type: 3}
-    lazhuSprite: {fileID: 0}
+    lazhuSprite: {fileID: 21300000, guid: 02c45b10ebb3943368362d7dd1942d4f, type: 3}
     tint: {r: 0.09803922, g: 0.47843137, b: 0.8, a: 1}
   - color: 5
     sprite: {fileID: 21300000, guid: 346d6e1bad86840f5918f4d8a4167fe6, type: 3}
