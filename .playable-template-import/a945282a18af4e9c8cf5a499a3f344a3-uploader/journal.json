@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "operation": "update",
+  "module": "uploader",
+  "commit": "f9e01adeec1e0c444a840dbb4f8ed121f2207597",
+  "remote": "git@github.com:lcy199608/UnityPlayableAdFramework.git",
+  "owned": [
+    {
+      "path": "Assets/Editor/UnityPlayableUploaderWindow.cs",
+      "action": "replace",
+      "before_sha256": "2d8cda535fad7db5ad74a056ecd3fa203f49f85a83159e2070d35d2dc91fe02a",
+      "sha256": "ba8a0db0bebf65cc2a8a7df0de8fb11dbefb0e41054341952a6dd36a30c17d4b",
+      "size": 83292,
+      "mode": 420,
+      "backup": "backups/Assets/Editor/UnityPlayableUploaderWindow.cs",
+      "before_mode": 420
+    }
+  ],
+  "dirs": [],
+  "dependency_changes": {},
+  "before_hash": "037337f18fb397da2d242e12dddcdafabcac979743ca6c8187aa139bc85bf9cd",
+  "after_hash": "037337f18fb397da2d242e12dddcdafabcac979743ca6c8187aa139bc85bf9cd"
+}
